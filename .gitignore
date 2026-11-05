@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# CirCor dataset
+the-circor-digiscope-phonocardiogram-dataset-1.0.3/
+*.wav
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Generated model checkpoints
+*.pt
+*.pth
