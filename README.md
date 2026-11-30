@@ -2,12 +2,10 @@
 
 **Machine Learning II (CC3043)**
 
-Faculty of Sciences, University of Porto (FCUP)  
+FCUP
 Academic Year 2026/2027
 
 **GitHub Repository:** [https://github.com/Elbro1234/HeartMurmur](https://github.com/Elbro1234/HeartMurmur)
-
-The repository is publicly accessible and does not require authentication or a collaborator invitation.
 
 ---
 
@@ -337,7 +335,7 @@ Nevertheless, reliable recognition of the Unknown murmur class remains an import
 
 **Machine Learning II — CC3043**
 
-Faculty of Sciences, University of Porto (FCUP)
+Faculdade de Ciências, Universidade do Porto
 
 Academic Year 2026/2027
 
