@@ -1,0 +1,80 @@
+{
+    "dataset": {
+        "patients": 942,
+        "recordings": 3163,
+        "training_patients": 659,
+        "validation_patients": 141,
+        "test_patients": 142,
+        "segments": 15062
+    },
+    "selected_mlp": {
+        "parameters": 2605827,
+        "validation_weighted_accuracy": 0.5910780669144982,
+        "test_accuracy": 0.7605633802816901,
+        "test_weighted_accuracy": 0.6666666666666666,
+        "test_macro_f1": 0.47790857667023395,
+        "test_confusion_matrix": [
+            [
+                90,
+                14,
+                1
+            ],
+            [
+                9,
+                18,
+                0
+            ],
+            [
+                7,
+                3,
+                0
+            ]
+        ]
+    },
+    "selected_cnn": {
+        "model": "CNN v3",
+        "parameters": 610788,
+        "validation_weighted_accuracy": 0.7881040892193308,
+        "test_accuracy": 0.8450704225352113,
+        "test_weighted_accuracy": 0.7703703703703704,
+        "test_macro_f1": 0.6395343705174886,
+        "test_confusion_matrix": [
+            [
+                97,
+                6,
+                2
+            ],
+            [
+                5,
+                21,
+                1
+            ],
+            [
+                5,
+                3,
+                2
+            ]
+        ]
+    },
+    "cross_validation": {
+        "folds": 4,
+        "pooled_accuracy": 0.7845220030349014,
+        "pooled_weighted_accuracy": 0.7832669322709164
+    },
+    "comparison": {
+        "weighted_accuracy_improvement_pp": 10.370370370370374,
+        "standard_accuracy_improvement_pp": 8.450704225352112,
+        "macro_f1_improvement_pp": 16.16257938472547,
+        "parameter_reduction_percent": 76.5606849572132
+    },
+    "hidden_competition": {
+        "patients": 100,
+        "recordings": 342,
+        "segments": 1387,
+        "predicted_class_distribution": {
+            "Absent": 63,
+            "Present": 30,
+            "Unknown": 7
+        }
+    }
+}

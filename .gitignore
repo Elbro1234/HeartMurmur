@@ -21,3 +21,13 @@ the-circor-digiscope-phonocardiogram-dataset-1.0.3/
 # Generated model checkpoints
 *.pt
 *.pth
+
+# Hidden competition dataset
+CirCor_test_students/
+
+# Competition predictions
+submissions/
+
+# Final selected model checkpoints
+!checkpoints/final_cnn_v3.pt
+!checkpoints/final_location_aware_mlp.pt
